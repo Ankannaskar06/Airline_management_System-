@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run AMSR Project",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-Command",
+				"cd 'd:\\var\\AMSR\\src' && javac -cp 'D:\\Database Mysql\\mysql-connector-j-8.2.0\\mysql-connector-j-8.2.0.jar;C:\\Users\\HP\\Downloads\\commons-dbutils-1.8.1-bin\\commons-dbutils-1.8.1\\commons-dbutils-1.8.1.jar;C:\\Users\\HP\\Downloads\\rs2xml.jar' -d 'd:\\var\\AMSR\\build\\classes' AMSR\\*.java && java -cp 'd:\\var\\AMSR\\build\\classes;D:\\Database Mysql\\mysql-connector-j-8.2.0\\mysql-connector-j-8.2.0.jar;C:\\Users\\HP\\Downloads\\commons-dbutils-1.8.1-bin\\commons-dbutils-1.8.1\\commons-dbutils-1.8.1.jar;C:\\Users\\HP\\Downloads\\rs2xml.jar' AMSR.HomePage"
+			],
+			"group": "test"
+		}
+	]
+}
